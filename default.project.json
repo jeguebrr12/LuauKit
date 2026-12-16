@@ -1,0 +1,11 @@
+{
+  "name": "LuauKit",
+  "tree": {
+    "$className": "DataModel",
+    "ServerScriptService": {
+      "LuauKit": {
+        "$path": "src"
+      }
+    }
+  }
+}
